@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy Diwali 2025</title>
+
+  <!-- Import Pacifico cursive font -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      background: linear-gradient(45deg, #fbc7a4, #ffafbd, #ffc3a0, #ffdde1);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+      color: #4b0019;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+
+    @keyframes gradientBG {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    header {
+      padding: 40px 20px;
+      background: rgba(255, 153, 102, 0.85);
+      box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+      border-radius: 0 0 30px 30px;
+      z-index: 10;
+      position: relative;
+    }
+
+    header h1 {
+      font-family: 'Pacifico', cursive;
+      font-weight: 700;
+      font-size: 3.5em;
+      margin: 0;
+      text-shadow: 2px 2px 5px #ff6700;
+      color: #4b0019;
+    }
+
+    main {
+      margin: 40px auto;
+      max-width: 700px;
+      padding: 30px 40px;
+      background: rgba(255, 255, 255, 0.75);
+      border-radius: 25px;
+      box-shadow: 0 0 20px #ffb347;
+      color: #4b0019;
+      font-size: 1.2em;
+      line-height: 1.6em;
+      position: relative;
+      z-index: 10;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 12px 30px;
+      font-size: 1.2em;
+      background-color: #ff9966;
+      border: none;
+      border-radius: 30px;
+      color: #4b0019;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      box-shadow: 0 4px 8px rgba(255, 153, 102, 0.7);
+    }
+
+    button:hover {
+      background-color: #e67333;
+    }
+
+    footer {
+      margin-top: 50px;
+      font-size: 0.9em;
+      color: #bf360c;
+      font-weight: 600;
+      position: relative;
+      z-index: 10;
+    }
+
+    #bg-video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    #bg-video iframe {
+      width: 177.77777778vh;
+      height: 100vh;
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+  </style>
+</head>
+<body>
+
+  <div id="bg-video">
+  <video autoplay  loop playsinline disablepictureinpicture>
+    <source src="https://d36vu4awtdgnqw.cloudfront.net/1czpg%2Ffile%2F2c654a3f4352ef5aa0d54f636b1806ea_89b5328bc8d337be07da5ba5ed768681.mp4?response-content-disposition=inline%3Bfilename%3D%222c654a3f4352ef5aa0d54f636b1806ea_89b5328bc8d337be07da5ba5ed768681.mp4%22%3B&response-content-type=video%2Fmp4&Expires=1761039387&Signature=aLAyiwH3tFejkf8zgaqxsv~Tlo4BR~JrDLV4C-WyqorJJD~HDh69dGEcWUcRJ8Wb41smoYQBFaI5vKNtwseJ~~PgT182oJfroXkYU8rkueO~ByMDyvJFgVxPambDvLpTOCw0lK~VKAgD96S1aCULK1kyi8CqAodIt49QpEcp8mbPAgZB3~fOFdWlhqf0FfZ~AdEATOBEZ-bZeD74t6jqwu8PaATwcmvjZgE8YGH3DaV1wmYhzr2a6m1GcvutZXWG1mWfXMgNOWljPWykqka8KvxOYgSzm0NxXDzEmNtov2SWy6RNCp7BoQ-HVlIsU3ZS8Bmy1YDZVvNBjfpQAEinUQ__&Key-Pair-Id=APKAJT5WQLLEOADKLHBQ" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+</div>
+  <audio id="bg-audio" autoplay muted loop>
+    <source src="https://s51.aconvert.com/convert/p3r68-cdx67/wicun-ew1oc.mp3" type="audio/mpeg" />
+    Your browser does not support the audio element.
+  </audio>
+
+  <header>
+    <h1>Happy Diwali 2025</h1>
+  </header>
+
+  <main>
+    <p id="thought">
+      Wishing you a Happy Diwali filled with the radiance of lights, the warmth of love, and the strength to overcome every challenge. May this festival ignite the fire of courage and illuminate your path to success and happiness. Happy Diwali!
+    </p>
+    <p id="author">— Tanmay Thakare</p>
+
+    <button onclick="showGreeting()">Click for a Special Diwali Message</button>
+
+    <p id="special-message" style="margin-top: 20px; font-weight: bold;"></p>
+  </main>
+
+  <footer>© 2025 Tanmay Thakare. All Rights Reserved.</footer>
+
+  <script>
+    function showGreeting() {
+      const msg = "Let the light of Diwali fill your heart with hope and your life with endless joy!";
+      document.getElementById('special-message').textContent = msg;
+    }
+  </script>
+
+</body>
+</html>
